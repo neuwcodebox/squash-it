@@ -68,12 +68,24 @@ behavior; the second organizes the boundary around the process that actually run
 
 ## Codex
 
+To install Squash It as a standalone skill, run this in Codex:
+
+```text
+$skill-installer Install https://github.com/neuwcodebox/squash-it/tree/main/skills/squash-it
+```
+
+Start a new thread after installation. The skill is then available as
+`$squash-it`.
+
+Alternatively, install it as a plugin:
+
 ```bash
 codex plugin marketplace add neuwcodebox/squash-it
 codex plugin add squash-it@squash-it
 ```
 
-Start a new thread after installation.
+The plugin version is available as `$squash-it:squash-it`. Start a new thread
+after installation.
 
 ## Claude Code
 

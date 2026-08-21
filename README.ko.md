@@ -71,12 +71,23 @@ Squash It 사용:
 
 ## Codex
 
+Squash It을 독립 스킬로 설치하려면 Codex 안에서 다음 명령을 실행하세요.
+
+```text
+$skill-installer https://github.com/neuwcodebox/squash-it/tree/main/skills/squash-it 에서 설치해줘
+```
+
+설치 후 새 스레드를 시작하면 `$squash-it`으로 사용할 수 있습니다.
+
+플러그인으로 설치하려면 다음 명령을 실행하세요.
+
 ```bash
 codex plugin marketplace add neuwcodebox/squash-it
 codex plugin add squash-it@squash-it
 ```
 
-설치 후에는 새 스레드를 시작하세요.
+플러그인으로 설치한 스킬의 호출명은 `$squash-it:squash-it`입니다. 설치 후에는
+새 스레드를 시작하세요.
 
 ## Claude Code
 
