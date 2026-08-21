@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "squash-it",
+  "description": "Keep revised artifacts coherent by collapsing revision history into the current intended state.",
+  "owner": {
+    "name": "neuwcodebox",
+    "url": "https://github.com/neuwcodebox"
+  },
+  "plugins": [
+    {
+      "name": "squash-it",
+      "description": "Keep revised artifacts coherent by collapsing revision history into the current intended state.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

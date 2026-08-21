@@ -1,0 +1,21 @@
+{
+  "name": "squash-it",
+  "interface": {
+    "displayName": "Squash It"
+  },
+  "plugins": [
+    {
+      "name": "squash-it",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/neuwcodebox/squash-it.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "squash-it",
+  "version": "0.1.0",
+  "description": "Keep revised artifacts coherent by collapsing revision history into the current intended state.",
+  "author": {
+    "name": "neuwcodebox",
+    "url": "https://github.com/neuwcodebox"
+  },
+  "homepage": "https://github.com/neuwcodebox/squash-it",
+  "repository": "https://github.com/neuwcodebox/squash-it",
+  "license": "MIT",
+  "keywords": [
+    "revision",
+    "editing",
+    "coherence",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Squash It",
+    "shortDescription": "Collapse revision history into the intended state",
+    "longDescription": "Keep revised code, prose, prompts, documentation, configuration, and plans coherent after feedback changes earlier decisions.",
+    "developerName": "neuwcodebox",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "websiteURL": "https://github.com/neuwcodebox/squash-it",
+    "defaultPrompt": [
+      "Use Squash It to resolve revision residue in this artifact.",
+      "Rewrite this artifact as the current requirements had been known from the start.",
+      "Review this change for superseded decisions that still remain."
+    ]
+  }
+}
